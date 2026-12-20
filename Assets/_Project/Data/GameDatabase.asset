@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7566f432af3e5174bb0704e8e483d5d8, type: 3}
+  m_Name: GameDatabase
+  m_EditorClassIdentifier: SpaceAdventure.Runtime::SpaceAdventure.GameDatabase
+  levels:
+  - {fileID: 11400000, guid: 51468402478c6864cbc3467b8136d98e, type: 2}
+  - {fileID: 11400000, guid: 110867847598d2b40ba228b4222431fd, type: 2}
+  - {fileID: 11400000, guid: 2b4208717c412934ea356b3a603905eb, type: 2}
+  - {fileID: 11400000, guid: 3ed8be9e9fd450b48b3b1cfa7bbba494, type: 2}
+  - {fileID: 11400000, guid: c40d6f888b0191f438100565f2f799b7, type: 2}
+  - {fileID: 11400000, guid: 72c51cc846edb7b48b1729d5073a32bc, type: 2}
+  - {fileID: 11400000, guid: d8b2487f8a4501548876ab518fcda65c, type: 2}
+  - {fileID: 11400000, guid: 817ce2093f443fb4393faaf6db0cabaa, type: 2}
+  - {fileID: 11400000, guid: c10d621fd61c92646b4ff28d54b40931, type: 2}
+  - {fileID: 11400000, guid: 4052ccc8ac6451048827889fd759db16, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: c02de833bfe73c44fbf35e37946cd9d1, type: 2}
+  - {fileID: 11400000, guid: 0889eaaf082225946918c5098e2730fa, type: 2}
+  - {fileID: 11400000, guid: e5107f7532291dc4c97e3e1b6bae5e97, type: 2}
+  - {fileID: 11400000, guid: f6a2da18beeb04944b596fe7f108b614, type: 2}
+  jetpacks:
+  - {fileID: 11400000, guid: ee49caf72e2667d41b3b421911cfa31c, type: 2}
+  - {fileID: 11400000, guid: 6839a6393f01a71498000e5ca5a264cc, type: 2}
+  - {fileID: 11400000, guid: 9d53ba791cf03484d9f8104f8faab09b, type: 2}
+  onlineConfig: {fileID: 11400000, guid: 717bc5be69180024ba5c18cc3d62b3a1, type: 2}
+  baseStats:
+    maxFuel: 100
+    thrustForce: 32
+    magnetRadius: 0.75
+    maxHp: 3
+  playerPrefab: {fileID: 2549585169723180145, guid: df8e257fdd050234e8d1fd243fe3c217, type: 3}
+  platformPrefab: {fileID: 4416892723811004160, guid: d72ddaa248015d546acc8ef088ee0c75, type: 3}
+  beaconPrefab: {fileID: 1811700001317725480, guid: c8c7c64016f996f41a6e60b7a2e56c85, type: 3}
+  coinPrefab: {fileID: 3319642657099751072, guid: 178d2b9c431ff444dab8e603fce3a1df, type: 3}
+  minePrefab: {fileID: 2129137159540336506, guid: f886f007c0c8d3745940289f31c4041a, type: 3}
+  dronePrefab: {fileID: 5652096047652622175, guid: c1d86a0eda8505f4baf54d74ed2130a8, type: 3}
+  turretPrefab: {fileID: 5680076335624451653, guid: 11581fd068f7f9f42af0bf189aeadd56, type: 3}
+  asteroidPrefab: {fileID: 267560619680923773, guid: e2773fc3fdf18e64fa12f6d46bd26461, type: 3}
+  bulletPrefab: {fileID: 819425962742662414, guid: 8a37de545d68386468442652aaa8780a, type: 3}
+  explosionPrefab: {fileID: 5607408768229892179, guid: 1fbbca0fbe7722040ab1199376009b5f, type: 3}
+  starSprite: {fileID: 21300000, guid: de84bf6c20612bd40bd7f74d22e97598, type: 3}
+  coinPoolSize: 24
+  bulletPoolSize: 10
+  asteroidPoolSize: 8
+  explosionPoolSize: 6

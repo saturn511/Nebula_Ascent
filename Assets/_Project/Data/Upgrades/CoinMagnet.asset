@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c0dfbc0663bf8b43b4d8bd711460950, type: 3}
+  m_Name: CoinMagnet
+  m_EditorClassIdentifier: SpaceAdventure.Runtime::SpaceAdventure.UpgradeData
+  id: magnet
+  displayName: Coin Magnet
+  description: Pulls in coins from further away so you can focus on flying.
+  effectText: +0.5 coin pickup radius per level
+  upgradeType: 2
+  maxLevel: 5
+  baseCost: 30
+  costIncreasePerLevel: 20
+  valuePerLevel: 0.5

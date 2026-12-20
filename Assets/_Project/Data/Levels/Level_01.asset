@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1369e9880f54f64fb250bd557b137dd, type: 3}
+  m_Name: Level_01
+  m_EditorClassIdentifier: SpaceAdventure.Runtime::SpaceAdventure.LevelData
+  levelNumber: 1
+  displayName: Launch Pad
+  tagline: 'Learn to fly: no hazards, just coins.'
+  themeColor: {r: 0.035, g: 0.05, b: 0.14, a: 1}
+  rewardCoins: 50
+  platformCount: 8
+  seed: 101
+  useAsteroids: 0
+  asteroidInterval: 3.5
+  mineCount: 0
+  droneCount: 0
+  turretCount: 0

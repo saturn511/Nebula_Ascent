@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3b84c2a65e905b43ab7ff514836d5ef, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: SpaceAdventure.Runtime::SpaceAdventure.AudioLibrary
+  mixer: {fileID: 24100000, guid: 51a4497138aee084fb0ef316db095e0f, type: 2}
+  menuMusic: {fileID: 8300000, guid: 5c4605cac6741dc47b1f1cdc4bff9b13, type: 3}
+  gameplayMusic: {fileID: 8300000, guid: e52d9867542ac294386e18cdc14f1fac, type: 3}
+  shopMusic: {fileID: 8300000, guid: 7672284c65a15e24690eb095dea60b9f, type: 3}
+  victoryMusic: {fileID: 8300000, guid: d363b7d74700df5469e007bcc9964f0d, type: 3}
+  defeatMusic: {fileID: 8300000, guid: 09877e05d821cd644b6c9b9a3d4d3cc0, type: 3}
+  playerIgnition: {fileID: 8300000, guid: 0c34af73d1a854a488055a75f8bc9d8c, type: 3}
+  playerThrustLoop: {fileID: 8300000, guid: ca8c8a21cbc3a8647b26abb14893f9cb, type: 3}
+  playerShutdown: {fileID: 8300000, guid: a0f19214260df174db25bfab7dfeae5c, type: 3}
+  playerLaunch: {fileID: 8300000, guid: 89d64a879273b1a4892b344506529226, type: 3}
+  playerLanding: {fileID: 8300000, guid: 40b943da026992946bb0fb387c30cdca, type: 3}
+  playerRefuel: {fileID: 8300000, guid: 3f3104549d3ead34faa372ac5adc5ae1, type: 3}
+  playerDamage: {fileID: 8300000, guid: cc1eb0426e0f239448bcfd3b3092013e, type: 3}
+  playerDeath: {fileID: 8300000, guid: 686f3258efe21ab4dbdcba2333e16d3b, type: 3}
+  playerRespawn: {fileID: 8300000, guid: 5932c7b187cee214899342a19b6cb2b7, type: 3}
+  coinPickup: {fileID: 8300000, guid: ec51ed2f9a5f8cb4bac41d8205d28e43, type: 3}
+  beaconActivate: {fileID: 8300000, guid: b51be5cf53b05784e9860a9eccf0c6e6, type: 3}
+  levelComplete: {fileID: 8300000, guid: 061e4e8ada09c5d46810ca1655972f58, type: 3}
+  levelFailure: {fileID: 8300000, guid: 6636775337bc56d4fad91991efd25fde, type: 3}
+  asteroidCollision: {fileID: 8300000, guid: 610418d2e823f49479919c93f98aed63, type: 3}
+  mineExplosion: {fileID: 8300000, guid: ce251f9a15fb9ed4380142d02364aa34, type: 3}
+  turretFire: {fileID: 8300000, guid: fb18d9a04a2bb484fbff891fc4e36767, type: 3}
+  projectileImpact: {fileID: 8300000, guid: 05ff99aa06165c346b640f6b55aa5115, type: 3}
+  droneAttack: {fileID: 8300000, guid: 689ad30a33e854e4f98198b7ef7125a8, type: 3}
+  playerCollision: {fileID: 8300000, guid: a0be651f2274a364eb725fef27e016f5, type: 3}
+  enemyDestroyed: {fileID: 8300000, guid: 923db6878f1387c4a86a9fc614cf0e9d, type: 3}
+  uiClick: {fileID: 8300000, guid: 9bf9697d6d2dd134c9739c89578f8f32, type: 3}
+  uiHover: {fileID: 8300000, guid: 2b705837cd2f3ea4f972c2674e91b568, type: 3}
+  uiPause: {fileID: 8300000, guid: ebe22018e44807648884648dd68adc9a, type: 3}
+  uiResume: {fileID: 8300000, guid: a5cdcf3d307934f4db29f529d5c317e6, type: 3}
+  uiPurchase: {fileID: 8300000, guid: 25448c41769fbae4cae75d4ab6e2022a, type: 3}
+  uiInsufficient: {fileID: 8300000, guid: 28de357b967a2bf46934588197a68537, type: 3}
+  uiUnlock: {fileID: 8300000, guid: 438b641ba1b75c24d9cb81b8f67e4dd3, type: 3}
+  uiLevelSelect: {fileID: 8300000, guid: aca3bcdd56d171b498ac6b2271ffb636, type: 3}
+  uiLocked: {fileID: 8300000, guid: 921186dc077bc39478a2ff63c5c24b2e, type: 3}
